@@ -1,0 +1,31 @@
+{
+  "power_reference": 6279.832320833333,
+  "type_map": {
+    "L": 0,
+    "M": 1,
+    "H": 2
+  },
+  "num_cols": [
+    "Air temperature",
+    "Process temperature",
+    "Rotational speed",
+    "Torque",
+    "Tool wear",
+    "Power",
+    "Temp_diff",
+    "Torque_wear_interaction",
+    "Power_deviation"
+  ],
+  "feature_columns": [
+    "Type",
+    "Air temperature",
+    "Process temperature",
+    "Rotational speed",
+    "Torque",
+    "Tool wear",
+    "Power",
+    "Temp_diff",
+    "Torque_wear_interaction",
+    "Power_deviation"
+  ]
+}
