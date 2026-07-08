@@ -34,7 +34,7 @@ def predict(data : SensorInput):
 
     row = {
         'Type' : type_map[data.Type],
-        "Air Temperature" : data.Air_temperature,
+        "Air temperature" : data.Air_temperature,
         "Process temperature": data.Process_temperature,
         "Rotational speed": data.Rotational_speed,
         "Torque": data.Torque,
