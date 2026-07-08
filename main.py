@@ -9,7 +9,7 @@ xgb = joblib.load('xgb_model.joblib')
 scaler = joblib.load('scaler.joblib')
 le = joblib.load('label_encoder.joblib')
 
-with open('congif.json') as f:
+with open('config.json') as f:
     config = json.load(f)
 
 power_reference = config["power_reference"]
